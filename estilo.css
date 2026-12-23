@@ -1,0 +1,61 @@
+/*
+  FICHA TÉCNICA
+  Utilidade: estilos visuais partilhados por index.html e privacidade.html.
+  Objetivo: tornar o site legível em computador e telemóvel, sem frameworks.
+  Fonte: escrito de raiz para a Kianda Automação.
+  Dados usados: nenhum. Não carrega tipos de letra nem recursos externos.
+*/
+:root {
+  --tinta: #12303a;
+  --suave: #49636c;
+  --mar: #0b6272;
+  --fundo: #f5f8f7;
+  --linha: #cbd9d9;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 1rem; }
+body {
+  margin: 0;
+  background: var(--fundo);
+  color: var(--tinta);
+  font: 1.0625rem/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+.faixa { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--mar); text-underline-offset: .2em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #e09a2b; outline-offset: 3px; }
+.topo { border-bottom: 1px solid var(--linha); background: #fff; }
+.topo .faixa {
+  display: flex; flex-wrap: wrap; gap: .25rem 1.5rem;
+  justify-content: space-between; padding-top: 1rem; padding-bottom: 1rem;
+}
+.marca { font-weight: 700; color: var(--tinta); text-decoration: none; }
+.abertura { background: var(--mar); color: #fff; padding: 4rem 0; }
+.abertura p { font-size: 1.2rem; max-width: 38rem; margin: 0 0 1.75rem; }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); margin: 0 0 1rem; letter-spacing: -.02em; }
+h2 { font-size: 1.5rem; margin: 2.75rem 0 .75rem; }
+h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+.botao {
+  display: inline-block; padding: .7rem 1.2rem; border-radius: .4rem;
+  background: #fff; color: var(--mar); font-weight: 650; text-decoration: none;
+}
+.botao:hover { text-decoration: underline; }
+main { padding-bottom: 3.5rem; }
+dl { margin: 1rem 0; border-top: 1px solid var(--linha); }
+dl div {
+  display: grid; grid-template-columns: 10rem 1fr; gap: .1rem 1rem;
+  padding: .8rem 0; border-bottom: 1px solid var(--linha);
+}
+dt { font-weight: 650; }
+dd { margin: 0; }
+li { margin-bottom: .4rem; }
+.nota { color: var(--suave); }
+.politica { padding-top: 2.5rem; }
+.politica + .politica { margin-top: 4rem; border-top: 4px solid var(--mar); }
+.politica h1, .politica .titulo { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 .5rem; }
+footer { border-top: 1px solid var(--linha); padding: 1.5rem 0; background: #fff; }
+footer p { margin: 0; }
+@media (max-width: 34rem) {
+  dl div { grid-template-columns: 1fr; }
+  .abertura { padding: 2.75rem 0; }
+}
