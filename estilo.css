@@ -2,13 +2,14 @@
   FICHA TÉCNICA
   Utilidade: estilos visuais partilhados por index.html e privacidade.html.
   Objetivo: tornar o site legível em computador e telemóvel, sem frameworks.
-  Fonte: escrito de raiz para a Kianda Automação.
+  Fonte: escrito de raiz para a Kianda Automação; cores do guia da marca, versão 1 (27/12/2026).
   Dados usados: nenhum. Não carrega tipos de letra nem recursos externos.
 */
 :root {
-  --tinta: #12303a;
+  --tinta: #16262a;
   --suave: #49636c;
-  --mar: #0b6272;
+  --mar: #0f5461;
+  --dourado: #d9a441;
   --fundo: #f5f8f7;
   --linha: #cbd9d9;
 }
@@ -22,13 +23,14 @@ body {
 }
 .faixa { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
 a { color: var(--mar); text-underline-offset: .2em; overflow-wrap: anywhere; }
-a:focus-visible { outline: 3px solid #e09a2b; outline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--dourado); outline-offset: 3px; }
 .topo { border-bottom: 1px solid var(--linha); background: #fff; }
 .topo .faixa {
   display: flex; flex-wrap: wrap; gap: .25rem 1.5rem;
-  justify-content: space-between; padding-top: 1rem; padding-bottom: 1rem;
+  justify-content: space-between; align-items: center; padding-top: 1rem; padding-bottom: 1rem;
 }
 .marca { font-weight: 700; color: var(--tinta); text-decoration: none; }
+.marca img { display: block; }
 .abertura { background: var(--mar); color: #fff; padding: 4rem 0; }
 .abertura p { font-size: 1.2rem; max-width: 38rem; margin: 0 0 1.75rem; }
 h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
@@ -37,7 +39,7 @@ h2 { font-size: 1.5rem; margin: 2.75rem 0 .75rem; }
 h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
 .botao {
   display: inline-block; padding: .7rem 1.2rem; border-radius: .4rem;
-  background: #fff; color: var(--mar); font-weight: 650; text-decoration: none;
+  background: var(--dourado); color: var(--tinta); font-weight: 650; text-decoration: none;
 }
 .botao:hover { text-decoration: underline; }
 main { padding-bottom: 3.5rem; }
